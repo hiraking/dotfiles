@@ -39,3 +39,6 @@ New-DotfileSymlink `
 New-DotfileSymlink `
     -LinkPath (Join-Path $HOME ".config\starship.toml") `
     -TargetPath (Join-Path $dotfilesRoot ".config\starship.toml")
+
+# 定期タスク（タスク スケジューラの \dotfiles\）
+& (Join-Path $PSScriptRoot "tasks\register-tasks.ps1")
